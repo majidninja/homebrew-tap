@@ -1,6 +1,6 @@
 cask "marsa" do
-  version "0.4.3"
-  sha256 "65f118f24f0d4d8accfc16e4672963e8e8c63f30521419bd633f4235814a0e9d"
+  version "0.4.4"
+  sha256 "91416dd606e865bbba57808f18317991b5813e34660246f439a66e03ea808810"
 
   url "https://github.com/majidninja/marsa/releases/download/v#{version}/marsa-macos-universal.dmg"
   name "Marsa"
